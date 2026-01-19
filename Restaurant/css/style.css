@@ -1,0 +1,9 @@
+.hero{
+    height: 60vh;
+    background-image: url('../images/fond.jpg');
+    background-size: cover;
+}
+
+.hero h1, p{
+    color: white;
+}
